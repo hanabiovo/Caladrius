@@ -1,0 +1,3 @@
+[mcp_servers.caladrius-mcp]
+command = "node"
+args = ["dist/server.js"]
